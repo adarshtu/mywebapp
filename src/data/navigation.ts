@@ -9,4 +9,5 @@
 export const appNavItems: NavItem[] = [
   { label: 'Dashboard', to: '/dashboard', icon: '🏠' },
   { label: 'Map', to: '/map', icon: '🗺️' },
+  { label: 'Games', to: '/games', icon: '🎮' },
 ]
