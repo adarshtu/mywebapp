@@ -71,6 +71,12 @@ export default function LoginPage() {
           Log in
         </button>
       </form>
+      <p className="mt-4 text-center text-sm font-bold text-ink/70">
+        <Link to="/dashboard" className="text-backwater-700 underline">
+          Preview the dashboard (sample data)
+        </Link>
+      </p>
     </AuthLayout>
   )
 }
+
