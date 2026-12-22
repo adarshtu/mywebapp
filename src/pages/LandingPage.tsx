@@ -1,4 +1,5 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import Logo from '../components/ui/Logo'
 import KeralaScene from '../components/landing/KeralaScene'
 
@@ -44,12 +45,7 @@ export default function LandingPage() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#how-to-play"
-              className="rounded-full bg-clay-500 px-6 py-2 font-extrabold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-clay-400"
-            >
-              Play Now
-            </a>
+            <Link to="/register" className="rounded-full bg-clay-500 px-6 py-2 font-extrabold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-clay-400">Play Now</Link>
           </nav>
 
           <button
@@ -75,13 +71,7 @@ export default function LandingPage() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#how-to-play"
-              onClick={() => setMenuOpen(false)}
-              className="mt-2 rounded-full bg-clay-500 px-6 py-3 text-center text-lg font-extrabold text-white"
-            >
-              Play Now
-            </a>
+            <Link to="/register" className="mt-2 rounded-full bg-clay-500 px-6 py-3 text-center text-lg font-extrabold text-white">Play Now</Link>
           </nav>
         )}
       </header>
@@ -104,12 +94,7 @@ export default function LandingPage() {
               adventure through Kerala’s geography and culture.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <a
-                href="#how-to-play"
-                className="w-full rounded-full bg-clay-500 px-10 py-4 text-xl font-extrabold text-white shadow-xl transition hover:-translate-y-1 hover:bg-clay-400 sm:w-auto"
-              >
-                ▶ Play Now
-              </a>
+              <Link to="/register" className="w-full rounded-full bg-clay-500 px-10 py-4 text-xl font-extrabold text-white shadow-xl transition hover:-translate-y-1 hover:bg-clay-400 sm:w-auto">▶ Play Now</Link>
               <a
                 href="#about"
                 className="w-full rounded-full bg-white/90 px-10 py-4 text-xl font-extrabold text-backwater-900 shadow-lg transition hover:-translate-y-1 sm:w-auto"
