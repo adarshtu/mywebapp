@@ -8,4 +8,5 @@
 // More links are added as we build each page.
 export const appNavItems: NavItem[] = [
   { label: 'Dashboard', to: '/dashboard', icon: '🏠' },
+  { label: 'Map', to: '/map', icon: '🗺️' },
 ]
